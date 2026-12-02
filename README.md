@@ -85,8 +85,8 @@ This project helped me understand the fundamentals of data analysis using Python
 
 Khushi Kumari
 
-GitHub: ## 👩‍💻 Author
+GitHub: ## Author
 
-**Khushi Kumari**
+Khushi Kumari
 
 GitHub: [https://github.com/khushi241013007117-bot]
